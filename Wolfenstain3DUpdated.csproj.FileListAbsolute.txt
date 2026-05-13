@@ -1,0 +1,10 @@
+D:\ООП\Wolfenstain3D Updated\bin\Debug\Wolfenstain3DUpdated.exe
+D:\ООП\Wolfenstain3D Updated\bin\Debug\Wolfenstain3DUpdated.pdb
+D:\ООП\Wolfenstain3D Updated\obj\Debug\Wolfenstain3DUpdated.csproj.AssemblyReference.cache
+D:\ООП\Wolfenstain3D Updated\obj\Debug\Wolfenstain3DUpdated.csproj.CoreCompileInputs.cache
+D:\ООП\Wolfenstain3D Updated\obj\Debug\Wolfenstain3DUpdated.exe
+D:\ООП\Wolfenstain3D Updated\obj\Debug\Wolfenstain3DUpdated.pdb
+D:\ООП\Wolfenstain3D Updated\bin\Debug\Assets\blue_stone_door.png
+D:\ООП\Wolfenstain3D Updated\bin\Debug\Assets\gray_floor.png
+D:\ООП\Wolfenstain3D Updated\bin\Debug\Assets\gray_block_wall.png
+D:\ООП\Wolfenstain3D Updated\bin\Debug\Assets\teal_ceiling.png
